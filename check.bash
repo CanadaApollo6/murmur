@@ -55,10 +55,6 @@ step "Clippy (warnings denied)"
 cargo clippy --all-targets -- -D warnings || fail "clippy warnings found"
 pass "No clippy warnings"
 
-step "Check"
-cargo check --all-targets || fail "test targets failed to compile"
-pass "Test targets compile"
-
 step "Tests"
 cargo test --all-targets || fail "tests failed"
 pass "All tests passed"
